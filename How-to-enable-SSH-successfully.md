@@ -6,9 +6,10 @@ In the gitea home directory change the admin file to add the following:
 
 Modify the 'server' section to include the following:
 
-    DISABLE_SSH = true
+    DISABLE_SSH = false
     SSH_DOMAIN = name.of.server
     DOMAIN = name.of.server
     SSH_PORT = 22222
     START_SSH_SERVER = true
+
 This will ensure the system works with ssh. Completely undocumented in everyone's places I could see.
